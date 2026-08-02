@@ -20,3 +20,5 @@ A responsive and interactive web-based image slider featuring dynamic thumbnail 
 1. Clone the repository:
    ```bash
    git clone [https://github.com/abdelrahmanmohsen723-lang/image-slider.git](https://github.com/abdelrahmanmohsen723-lang/image-slider.git)
+## 🧑‍💻(Developer)
+[Abd Elrahman Mohsen](https://github.com/abdelrahmanmohsen723-lang)
